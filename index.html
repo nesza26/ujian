@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POSTER</title>
+  <style>
+    body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background-color: #fffafc;
+  color: #333;
+}
+
+/* Header */
+.magazine-header {
+  background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+  color: #fff;
+  border-bottom: 5px dashed #ff6f91;
+}
+.magazine-header h1 {
+  font-size: 3rem;
+  text-shadow: 2px 2px #ff6f91;
+}
+.tagline {
+  font-style: italic;
+}
+
+/* Hero Section */
+.hero {
+  background: url('majalah-bg.jpg') no-repeat center center/cover;
+  height: 50vh;
+  background-blend-mode: multiply;
+  background-color: rgba(255, 111, 145, 0.6);
+}
+.hero h2 {
+  font-size: 2.5rem;
+  animation: bounce 2s infinite;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Artikel Poster */
+.article-card {
+  background-color: #ffe0f0;
+  border: 3px solid #ff6f91;
+  transition: transform 0.3s ease;
+}
+.article-card:hover {
+  transform: rotate(-2deg) scale(1.02);
+}
+
+/* Gambar Poster */
+.funny-img:hover {
+  transform: scale(1.1) rotate(5deg);
+  transition: 0.3s ease;
+  filter: brightness(1.2);
+}
+
+/* Komentar */
+.comment-section {
+  background-color: #f0fff0;
+  border: 3px dotted #00bcd4;
+}
+.btn-pink {
+  background-color: #ff6f91;
+  color: #fff;
+  font-weight: bold;
+}
+.btn-pink:hover {
+  background-color: #ff3f71;
+}
+
+/* Footer */
+.magazine-footer {
+  background: linear-gradient(90deg, #a1c4fd, #c2e9fb);
+  color: #333;
+  font-weight: bold;
+}
+  </style>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="magazine-header text-center ">
+    <h1>📰 CERKAK 🎉</h1>
+    <p class="tagline">Animasi & Poster</p>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero text-center text-white d-flex align-items-center justify-content-center">
+    <main>
+      <h2 class="fw-bold">Penyimpangan Prilaku REMAJA</h2>
+      <p>Bahasa Jawa & Agama</p>
+    </main>
+  </section>
+
+  <!-- Konten Majalah -->
+  <main class="container my-5">
+    <main class="row">
+      <!--Bahasa Jawa -->
+      <main >
+        <article class="article-card p-3 rounded mb-4">
+          <h3 align="center">📚 Bahasa Jawa</h3>
+          <img src="jawa.jpg" class="img-fluid rounded mb-3 funny-img" alt="Poster Bahasa Jawa" width="200" >
+          <p><i>(Animasi)</i></p>
+          <h4 align="center">“Sepurane, Aku Ora Kuat”</h4>
+          <p>
+Nalika awan wis rada surup, Raka lungguh dhewekan ing pojok taman sekolah. Tangane nyekel rokok kosong, pikirane mumet. Dudu rokok beneran, mung rokok bayangan saka ajakan kancane sing wis mulai nyoba narkoba.</p>
+<p>
+“Rak, ayo ngopi nang omahe Damar. Ana barang anyar, katanya iso nggawe pikiran plong,” ujare Damar wingi sore.</p>
+<p>
+Raka mung mesem, nanging atine gundah. Damar kuwi kancane saka cilik, bareng dolanan, bareng sekolah. Nanging saiki, dalane wis beda.
+Damar wis mlebu jurang narkoba.</p>
+<p>
+Esuk kuwi, Bu Rini guru BK ngajari bab bahaya narkoba. “Narkoba kuwi racun. Bisa ngrusak otak, ati, masa depan. Sekali nyoba, angel metu,” ujare kanthi tegas.</p>
+<p>
+Raka kelingan omonge ibu. Kelingan bapake sing kerja keras, ibune sing tansah ndongakake. Kelingan cita-citane dadi guru olahraga.</p>
+<p>
+Wengi kuwi, Damar nelpon maneh. “Rak, ayo cepet. Sekali wae, ben ngerti rasane.”</p>
+<p>
+Raka ngelus dada. “Dam, sepurane. Aku ora kuat. Aku milih masa depanku. Aku milih sehat. Aku milih ora.”</p>
+<p>
+Telepon ditutup. Raka nangis, nanging kuwi tangis lega. Tangis wong sing wis wani milih dalan sing bener.
+ </p>
+ <p>
+Esuk-esuk, Raka nulis ing mading sekolah:<br>  
+<b>“Katakan TIDAK pada narkoba. Sayangi awakmu, sayangi uripmu.”</b>
+          </p>
+        </article>
+      </main>
+
+      <!-- Agama -->
+      <main >
+        <article class="article-card p-3 rounded mb-4">
+          <h3 align="center">🙏 Agama</h3>
+          <img src="agama.jpg" class="img-fluid rounded mb-3 funny-img" alt="Poster Agama" width="200">
+          <p><i>(Poster)</i></p>
+        </article>
+      </main>
+    </main>
+
+    <!-- Komentar Pembaca -->
+    <section class="comment-section mt-5">
+      <h4>💬 Komentar Pembaca</h4>
+      <form  method="POST" class="p-3 rounded bg-light">
+        <main class="mb-3">
+          <label for="nama" class="form-label">Nama:</label>
+          <input type="text" id="nama" name="nama" class="form-control" required>
+        </main>
+        <main class="mb-3">
+          <label for="komentar" class="form-label">Komentar:</label>
+          <textarea id="komentar" name="komentar" class="form-control" rows="4" required></textarea>
+        </main>
+        <button type="submit" class="btn btn-pink">Kirim Komentar 🚀</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="magazine-footer text-center py-3">
+    <p>💡 &copy; Nesza Angelina Putri💡</p>
+  </footer>
+
+</body>
+</html>
